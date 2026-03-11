@@ -1,4 +1,4 @@
-# Azure ARM Storage Account Deployment
+# Azure Storage Deployment using ARM Templates
 
 This project demonstrates deploying an Azure Storage Account using an ARM template.
 
